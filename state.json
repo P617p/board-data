@@ -1,1 +1,1 @@
-{"day_start_balance": 29.14, "date": "2026-08-21", "last_balance": 29.14, "strat": {"date": "2026-11-30", "fired": ["bigchg"], "count": 1, "key": "bigchg", "text": "真爱美家 今日大涨 6.5%", "ts": 1796011424}, "work_remind_ts": 1795759130}
+{"day_start_balance": 29.14, "date": "2026-08-21", "last_balance": 29.14, "strat": {"date": "2026-11-30", "fired": ["bigchg", "vol"], "count": 2, "key": "vol", "text": "真爱美家 放量异动！量比2.1", "ts": 1796016202}, "work_remind_ts": 1795759130}
